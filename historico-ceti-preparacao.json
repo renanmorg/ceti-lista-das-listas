@@ -1,0 +1,912 @@
+{
+  "schema": 2,
+  "historico": [
+    {
+      "ano": 2013,
+      "fonte": "https://www.termometrooscar.com/store/p3014/TOP_10_Melhores_Filmes.html",
+      "top10": [
+        {
+          "posicao": 1,
+          "titulo": "Azul é a Cor Mais Quente",
+          "posterLegado": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/azul-e-a-cor-mais-quente_orig.jpg"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Inside Llewyn Davis"
+        },
+        {
+          "posicao": 3,
+          "titulo": "A Grande Beleza"
+        },
+        {
+          "posicao": 4,
+          "titulo": "O Ato de Matar"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Gravidade"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Blue Jasmine"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Capitão Phillips",
+          "tituloComoPublicado": "Capitão Philips"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Nebraska"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Antes da Meia Noite"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Frances Ha"
+        }
+      ],
+      "mencoes": [],
+      "estadoMencoes": "não localizadas"
+    },
+    {
+      "ano": 2014,
+      "fonte": "https://www.termometrooscar.com/store/p3015/TOP_10_Melhores_Filmes.html",
+      "top10": [
+        {
+          "posicao": 1,
+          "titulo": "Garota Exemplar",
+          "posterLegado": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/garota-exemplar_orig.jpg"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Mommy"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Boyhood - Da Infância à Juventude"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Ida"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Sob a Pele"
+        },
+        {
+          "posicao": 4,
+          "titulo": "O Grande Hotel Budapeste"
+        },
+        {
+          "posicao": 5,
+          "titulo": "O Abutre"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Relatos Selvagens"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Foxcatcher - Uma História que Chocou o Mundo"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Leviatã"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Mr. Turner"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Dois Dias, Uma Noite"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Amantes Eternos"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Força Maior"
+        }
+      ],
+      "mencoes": [],
+      "estadoMencoes": "não localizadas"
+    },
+    {
+      "ano": 2015,
+      "fonte": "https://www.termometrooscar.com/store/p3016/TOP_10_Melhores_Filmes.html",
+      "top10": [
+        {
+          "posicao": 1,
+          "titulo": "Mad Max: Estrada da Fúria",
+          "posterLegado": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/mad-max-estrada-da-furia_orig.jpg"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Filho de Saul"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Star Wars: O Despertar da Força"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Perdido em Marte"
+        },
+        {
+          "posicao": 5,
+          "titulo": "DivertidaMente"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Anomalisa"
+        },
+        {
+          "posicao": 6,
+          "titulo": "O Clube"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Amy"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Sicario"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Ponte dos Espiões"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Acima das Nuvens"
+        },
+        {
+          "posicao": 9,
+          "titulo": "45 Anos"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Que Horas Ela Volta?"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Jurassic World: O Mundo dos Dinossauros",
+          "tituloComoPublicado": "Jurassic Wold - O Mundo dos Dinossauros"
+        }
+      ],
+      "mencoes": [],
+      "estadoMencoes": "não localizadas"
+    },
+    {
+      "ano": 2016,
+      "fonte": "https://www.termometrooscar.com/store/p3017/TOP_10_Melhores_Filmes.html",
+      "top10": [
+        {
+          "posicao": 1,
+          "titulo": "A Chegada",
+          "posterLegado": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/a-chegada_orig.jpg"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Capitão Fantástico"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Rogue One"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Zootopia"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Sully"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Elle"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Animais Noturnos"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Aquarius"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Animais Fantásticos"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Dr. Estranho"
+        }
+      ],
+      "mencoes": [],
+      "estadoMencoes": "não localizadas"
+    },
+    {
+      "ano": 2017,
+      "fonte": "https://www.termometrooscar.com/store/p3018/TOP_10_Melhores_Filmes.html",
+      "top10": [
+        {
+          "posicao": 1,
+          "titulo": "Dunkirk",
+          "posterLegado": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/dunkirk_orig.jpg"
+        },
+        {
+          "posicao": 2,
+          "titulo": "A Forma da Água"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Me Chame Pelo Seu Nome"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Mãe!"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Em Ritmo de Fuga"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Blade Runner 2049"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Artista do Desastre"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Corra!"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Projeto Flórida"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Logan"
+        }
+      ],
+      "mencoes": [],
+      "estadoMencoes": "não localizadas"
+    },
+    {
+      "ano": 2018,
+      "fonte": "https://www.termometrooscar.com/store/p3019/TOP_10_Melhores_Filmes.html",
+      "top10": [
+        {
+          "posicao": 1,
+          "titulo": "Roma",
+          "posterLegado": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/roma_orig.jpg"
+        },
+        {
+          "posicao": 1,
+          "titulo": "Nasce Uma Estrela",
+          "posterLegado": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/nasce-uma-estrela_orig.jpg"
+        },
+        {
+          "posicao": 2,
+          "titulo": "A Favorita"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Se a Rua Beale Falasse"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Infiltrado na Klan"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Um Lugar Silencioso"
+        },
+        {
+          "posicao": 6,
+          "titulo": "O Retorno de Mary Poppins"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Guerra Fria"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Pantera Negra"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Ilha de Cachorros"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Primeiro Homem"
+        }
+      ],
+      "mencoes": [],
+      "estadoMencoes": "não localizadas"
+    },
+    {
+      "ano": 2019,
+      "fonte": "https://www.termometrooscar.com/store/p3020/TOP_10_Melhores_Filmes.html",
+      "top10": [
+        {
+          "posicao": 1,
+          "titulo": "Bacurau",
+          "posterLegado": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p3020_i1_w514.jpeg?width=320"
+        },
+        {
+          "posicao": 2,
+          "titulo": "A Vida Invisível"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Democracia em Vertigem"
+        },
+        {
+          "posicao": 4,
+          "titulo": "História de Um Casamento"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Parasita"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Coringa"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Era Uma Vez em Hollywood"
+        },
+        {
+          "posicao": 7,
+          "titulo": "O Irlandês"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Dor e Glória"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Dois Papas"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Entre Facas e Segredos"
+        }
+      ],
+      "mencoes": [],
+      "estadoMencoes": "não localizadas"
+    },
+    {
+      "ano": 2020,
+      "fonte": "https://www.termometrooscar.com/store/p3021/TOP_10_Melhores_Filmes.html",
+      "top10": [
+        {
+          "posicao": 1,
+          "titulo": "O Som do Silêncio",
+          "posterLegado": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/o-som-do-sile-ncio_orig.jpg"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Mank"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Os 7 de Chicago"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Soul"
+        },
+        {
+          "posicao": 5,
+          "titulo": "A Voz Suprema do Blues"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Estou Pensando em Acabar com Tudo"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Nunca, Raramente, Às Vezes, Sempre"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Tenet"
+        },
+        {
+          "posicao": 8,
+          "titulo": "O Céu da Meia Noite"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Vastidão da Noite"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Destacamento Blood"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Palm Springs"
+        }
+      ],
+      "mencoes": [],
+      "estadoMencoes": "não localizadas"
+    },
+    {
+      "ano": 2021,
+      "fonte": "https://www.termometrooscar.com/store/p3026/TOP_10_Melhores_Filmes.html",
+      "top10": [
+        {
+          "posicao": 1,
+          "titulo": "Belfast",
+          "posterLegado": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/belfast_orig.jpg"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Duna"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Ataque dos Cães"
+        },
+        {
+          "posicao": 4,
+          "titulo": "A Mão de Deus"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Não Olhe para Cima"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Amor, Sublime Amor"
+        },
+        {
+          "posicao": 7,
+          "titulo": "King Richard: Criando Campeãs"
+        },
+        {
+          "posicao": 8,
+          "titulo": "tick, tick... BOOM!"
+        },
+        {
+          "posicao": 9,
+          "titulo": "No Ritmo do Coração"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Identidade"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Drive My Car",
+          "tituloComoPublicado": "Drive My Car Blood"
+        },
+        {
+          "posicao": 10,
+          "titulo": "A Filha Perdida"
+        }
+      ],
+      "mencoes": [],
+      "estadoMencoes": "não localizadas"
+    },
+    {
+      "ano": 2022,
+      "fonte": "https://www.termometrooscar.com/store/p3201/TOP_10_Melhores_Filmes.html",
+      "top10": [
+        {
+          "posicao": 1,
+          "titulo": "Os Banshees de Inisherin",
+          "posterLegado": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/banshees-of-inisherin_orig.jpg"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Tudo em Todo o Lugar ao Mesmo Tempo"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Aftersun"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Pinóquio por Guillermo del Toro"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Não Olhe para Cima"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Avatar: O Caminho da Água"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Nada de Novo no Front"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Paloma"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Argentina, 1985"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Glass Onion: Um Mistério Knives Out"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Top Gun: Maverick"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Elvis"
+        }
+      ],
+      "mencoes": [],
+      "estadoMencoes": "não localizadas"
+    },
+    {
+      "ano": 2023,
+      "fonte": "https://www.termometrooscar.com/store/p3242/TOP_10_Melhores_Filmes.html",
+      "top10": [
+        {
+          "posicao": 1,
+          "titulo": "Pobres Criaturas",
+          "posterLegado": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/poor-things-ver3-xlgpoooor_orig.jpg"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Oppenheimer"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Assassinos da Lua das Flores"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Anatomia de Uma Queda"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Zona de Interesse"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Vidas Passadas"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Maestro"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Segredos de Um Escândalo"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Todos Nós Desconhecidos"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Folhas de Outono"
+        },
+        {
+          "posicao": 9,
+          "titulo": "A Sociedade da Neve"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Barbie"
+        }
+      ],
+      "mencoes": [],
+      "estadoMencoes": "não localizadas"
+    },
+    {
+      "ano": 2024,
+      "fonte": "https://www.termometrooscar.com/testlist.html",
+      "top10": [
+        {
+          "posicao": 1,
+          "titulo": "Ainda Estou Aqui",
+          "posterLegado": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/ainda-estou-aqui-xlg_1.jpg"
+        },
+        {
+          "posicao": 2,
+          "titulo": "A Substância"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Anora"
+        },
+        {
+          "posicao": 4,
+          "titulo": "The Seed of the Sacred Fig"
+        },
+        {
+          "posicao": 4,
+          "titulo": "All We Imagine as Light"
+        },
+        {
+          "posicao": 5,
+          "titulo": "O Brutalista"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Duna - parte 2"
+        },
+        {
+          "posicao": 7,
+          "titulo": "A Verdadeira Dor"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Nickel Boys"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Wicked"
+        },
+        {
+          "posicao": 9,
+          "titulo": "O Quarto ao Lado"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Rivais"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Emilia Pérez"
+        }
+      ],
+      "mencoes": [
+        {
+          "categoria": "Melhor Filme de Terror",
+          "agraciado": "Longlegs: Vínculo Mortal"
+        },
+        {
+          "categoria": "Surpresa do Ano",
+          "agraciado": "A volta de Demi Moore com \"A Substância\""
+        },
+        {
+          "categoria": "Melhor Cochilo do Cinema",
+          "agraciado": "O Corvo"
+        },
+        {
+          "categoria": "Filme Mais Superestimado",
+          "agraciado": "Emilia Pérez"
+        },
+        {
+          "categoria": "Filme Mais Subestimado",
+          "agraciado": "Jurado nº 2"
+        },
+        {
+          "categoria": "Melhor Documentário",
+          "agraciado": "Super/Man: A História de Chistopher Reeve"
+        },
+        {
+          "categoria": "Melhor Blockbuster",
+          "agraciado": "Deadpool & Wolverine"
+        },
+        {
+          "categoria": "Melhor Soundtrack",
+          "agraciado": "Coringa: Delírio a Dois"
+        },
+        {
+          "categoria": "Pior Filme do Ano",
+          "agraciado": "Madame Teia"
+        },
+        {
+          "categoria": "Melhor Comédia",
+          "agraciado": "Os Fantasmas Ainda se Divertem"
+        },
+        {
+          "categoria": "Melhor Continuação",
+          "agraciado": "Alien: Romulus"
+        },
+        {
+          "categoria": "Melhor Retorno ou Redenção",
+          "agraciado": "Jesse Eisenberg com \"A Verdadeira Dor\""
+        },
+        {
+          "categoria": "Melhor Nova Estrela",
+          "agraciado": "Yura Borisov por \"Anora\""
+        },
+        {
+          "categoria": "Melhor Filme Indie Underground",
+          "agraciado": "Dídi"
+        },
+        {
+          "categoria": "Guilty Pleasure do Ano",
+          "agraciado": "Armadilha"
+        }
+      ],
+      "estadoMencoes": "recuperadas"
+    },
+    {
+      "ano": 2025,
+      "fonte": "https://raw.githubusercontent.com/renanmorg/ceti-lista-das-listas/main/dist/ceti.json",
+      "top10": [
+        {
+          "posicao": 1,
+          "titulo": "O Agente Secreto",
+          "posterLegado": "https://i.imgur.com/7RAcEC3.jpeg"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Uma Batalha Após a Outra",
+          "posterLegado": "https://i.imgur.com/oNV8zg6.jpeg"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Pecadores",
+          "posterLegado": "https://i.imgur.com/9WigP8l.jpeg"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Valor Sentimental",
+          "posterLegado": "https://i.imgur.com/tOWKjVZ.jpeg"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Foi Apenas Um Acidente",
+          "posterLegado": "https://i.imgur.com/uKXchst.jpeg"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Sirât",
+          "posterLegado": "https://i.imgur.com/AxbPQo0.jpeg"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Hamnet",
+          "posterLegado": "https://i.imgur.com/Gmnuszl.jpeg"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Frankenstein",
+          "posterLegado": "https://i.imgur.com/EeYKwmM.jpeg"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Se Eu Tivesse Pernas, Eu Te Chutaria",
+          "posterLegado": "https://i.imgur.com/aVHcvyG.jpeg"
+        },
+        {
+          "posicao": 9,
+          "titulo": "A Única Saída",
+          "posterLegado": "https://i.imgur.com/UIO2q75.jpeg"
+        },
+        {
+          "posicao": 9,
+          "titulo": "F1",
+          "posterLegado": "https://i.imgur.com/Jajay7q.jpeg"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Sonhos de Trem",
+          "posterLegado": "https://i.imgur.com/haXClB4.jpeg"
+        },
+        {
+          "posicao": 10,
+          "titulo": "A Hora do Mal",
+          "posterLegado": "https://i.imgur.com/mqofUMR.jpeg"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Vivo ou Morto: Um Mistério Knives Out",
+          "posterLegado": "https://i.imgur.com/fauG5y4.jpeg"
+        }
+      ],
+      "mencoes": [
+        {
+          "categoria": "Melhor Filme de Terror",
+          "agraciado": "Extermínio: A Evolução",
+          "posterLegado": "https://i.imgur.com/MOEZppx.jpeg"
+        },
+        {
+          "categoria": "Melhor Comédia",
+          "agraciado": "Corra que a Polícia Vem Aí!",
+          "posterLegado": "https://i.imgur.com/ojwg2FZ.jpeg"
+        },
+        {
+          "categoria": "Melhor Blockbuster",
+          "agraciado": "Superman",
+          "posterLegado": "https://m.media-amazon.com/images/M/MV5BOTVlYWRjOTItNzg3ZC00ZDE5LWE4MmItZDA2OTQyOTAyZmZmXkEyXkFqcGc@._V1_.jpg"
+        },
+        {
+          "categoria": "Filme Mais Subestimado",
+          "agraciado": "The Mastermind",
+          "posterLegado": "https://i.imgur.com/aIMLxos.jpeg"
+        },
+        {
+          "categoria": "Filme Mais Superestimado",
+          "agraciado": "Wicked - parte 2",
+          "posterLegado": "http://i.imgur.com/EYsZO8f.jpeg"
+        },
+        {
+          "categoria": "Melhor Documentário",
+          "agraciado": "Apocalipse nos Trópicos",
+          "posterLegado": "https://i.imgur.com/elut1pp.jpeg"
+        },
+        {
+          "categoria": "Melhor Continuação",
+          "agraciado": "Zootopia 2",
+          "posterLegado": "https://i.imgur.com/DqCIwjs.jpeg"
+        },
+        {
+          "categoria": "Melhor Surpresa do Ano",
+          "agraciado": "Amy Madigan por \"A Hora do Mal\"",
+          "posterLegado": "https://ew.com/thmb/c9T5ct098qMXZJD7rxVzDMIcFJw=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc()/Amy-Madigan-Weapons-092325-01-4d483e38a26b438fa82f1e1840e692e5.jpg"
+        },
+        {
+          "categoria": "Melhor Nova Estrela",
+          "agraciado": "Chase Infiniti por \"Uma Batalha Após a Outra\"",
+          "posterLegado": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/09/chase-infiniti-in-one-battle-after-another-1280x720.jpg"
+        },
+        {
+          "categoria": "Melhor Retorno ou Redenção",
+          "agraciado": "Dwayne Johnson com \"Coração de Lutador - The Smashing Machine\"",
+          "posterLegado": "https://clubedecinema.pt/wp-content/uploads/2025/06/Dwayne-Johnson-in-The-Smashing-Machine-042925-01-ee6b9a3560aa4b1e8218000828c2d83d.jpg"
+        },
+        {
+          "categoria": "Melhor Filme Indie Underground",
+          "agraciado": "Sorry, Baby",
+          "posterLegado": "https://i.imgur.com/hkXYV0b.jpeg"
+        },
+        {
+          "categoria": "Melhor Soundtrack",
+          "agraciado": "Guerreiras do K-POP",
+          "posterLegado": "https://i.imgur.com/so6BgBo.jpeg"
+        },
+        {
+          "categoria": "Melhor Paceria Cinematográfica",
+          "agraciado": "Emma Stone, Yorgos Lanthimos e Jesse Plemon por \"Bugonia\"",
+          "posterLegado": "https://cdn01.justjared.com/wp-content/uploads/2025/10/bugonia-bfi/emma-stone-premiere-bugonia-at-bfi-london-film-festival-25.jpg"
+        },
+        {
+          "categoria": "Melhor Homenagem da Sétima Arte",
+          "agraciado": "Nouvelle Vague",
+          "posterLegado": "https://i.imgur.com/k3uhrfO.jpeg"
+        },
+        {
+          "categoria": "Saudade do Ano",
+          "agraciado": "Diane Keaton",
+          "posterLegado": "https://cdn-images.dzcdn.net/images/artist/efde7c54be531b6a0b86eb60eb001add/1900x1900-000000-80-0-0.jpg"
+        },
+        {
+          "categoria": "Melhor Guilty Pleasure",
+          "agraciado": "Premonição 6: Laços de Sangue",
+          "posterLegado": "https://m.media-amazon.com/images/M/MV5BMzc3OWFhZWItMTE2Yy00N2NmLTg1YTktNGVlNDY0ODQ5YjNlXkEyXkFqcGc@._V1_.jpg"
+        },
+        {
+          "categoria": "Maior Cochilo no Cinema",
+          "agraciado": "Capitão América: Admirável Mundo Novo",
+          "posterLegado": "https://m.media-amazon.com/images/M/MV5BYTMyMTUwNGYtYzNlNC00MDI4LWIxYTQtZGYyNjRiZTYyMWMzXkEyXkFqcGc@._V1_.jpg"
+        },
+        {
+          "categoria": "Pior Filme do Ano",
+          "agraciado": "A Guerra dos Mundos",
+          "posterLegado": "https://m.media-amazon.com/images/M/MV5BOWVlZDUzNTgtYzcxNC00OTYyLThlZjYtZDc1MTM2ZmI1Y2IzXkEyXkFqcGc@._V1_.jpg"
+        }
+      ],
+      "estadoMencoes": "recuperadas"
+    }
+  ],
+  "observacao": "Preparação: aguarda cache estático GitHub dos cartazes; não referenciado pelo Weebly."
+}
