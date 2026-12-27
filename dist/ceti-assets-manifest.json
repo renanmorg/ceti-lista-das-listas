@@ -53,7 +53,7 @@
       "status": "ok"
     },
     "assets/ceti/logos/pub-dazed.webp": {
-      "status": "failed"
+      "status": "ok"
     },
     "assets/ceti/logos/pub-deadline.webp": {
       "status": "ok"
@@ -1159,9 +1159,9 @@
   },
   "summary": {
     "total": 385,
-    "ok": 384,
-    "failed": 1,
-    "logos": 89,
+    "ok": 385,
+    "failed": 0,
+    "logos": 90,
     "logosExpected": 90,
     "posters": 295
   }
