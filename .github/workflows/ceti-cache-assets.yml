@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -m pip install --disable-pip-version-check Pillow
+      - run: python3 -m pip install --disable-pip-version-check Pillow CairoSVG
       - name: Arquivar imagens oficiais ainda pendentes
         run: |
           python3 - <<'PYTHON'
@@ -27,7 +27,7 @@ jobs:
 
           sources = {
               'pub-wbur': ('https://www.wbur.org/', ['https://static.wbur.org/images/wbur-logo/apple-touch-icon.png'], ''),
-              'pub-financial-times': ('https://www.ft.com/', [], ''),
+              'pub-financial-times': ('https://www.ft.com/', ['https://images.ft.com/v3/image/raw/ftlogo-v1%3Abrand-ft-logo-square-coloured?source=page-kit&format=svg','https://www.ft.com/__origami/service/image/v2/images/raw/ftlogo-v1%3Abrand-ft-logo-square-coloured?source=update-logos&format=svg'], ''),
               'pub-a-a-dowd': ('https://prospect.org/author/a-a-dowd/', [], 'dowd'),
               'pub-the-salt-lake-tribune': ('https://www.sltrib.com/', [], ''),
               'pub-the-economist': ('https://www.economist.com/', [], ''),
@@ -94,6 +94,9 @@ jobs:
                   seen.add(url)
                   try:
                       data, final = download(url, 6_000_000)
+                      if key == 'pub-financial-times' and b'<svg' in data[:1000]:
+                          import cairosvg
+                          data = cairosvg.svg2png(bytestring=data, output_width=360, output_height=360)
                       img = Image.open(io.BytesIO(data))
                       if min(img.size) < 24 or max(img.size) > 4000:
                           raise ValueError('dimensoes invalidas')
